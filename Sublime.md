@@ -670,7 +670,7 @@ and I have some modifications, using the packagedev package:
 
 Project definition should be something like:
 
-```json
+```
 {
 	"folders":
 	[
