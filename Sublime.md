@@ -5,7 +5,7 @@ Contains sublime text config stuff
 
 Current settings are:
 
-```json
+```
 {
 	"theme": "Adaptive.sublime-theme",
 	"font_face": "Berkeley Mono",
