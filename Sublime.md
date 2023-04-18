@@ -1262,6 +1262,10 @@ Project definition should be something like:
 	[
 		{
 			"path": "."
+		}, 
+		{
+			"name": "Include(windows)", 
+			"path": "C:/Program Files (x86)/Windows Kits/10/Include/10.0.19041.0/um/"
 		}
 	], 
 
@@ -1269,9 +1273,9 @@ Project definition should be something like:
         {
             "name": "cl_cpp",
             "selector": "source.c++",
-            "cmd": ["build.bat"],
-            "shell": true,
             "working_dir": "${project_path:${folder}}", 
+            "cmd": ["build.bat", "${project_base_name}"],
+            "shell": true,
             "file_regex": "^(.+?)\\((\\d+)\\)\\s*:\\s*(?:fatal error|error|warning) C\\d+\\s*:\\s*(.+)$", 
             "variants":
     [
@@ -1292,5 +1296,12 @@ where the `build.bat` file is like:
 ```bat
 @echo off 
 
-cl /nologo /Zi /Fe:build\app.exe /Fo:build\ /Fd:build\ code/test.cpp
+echo --- building project: %1 ---
+
+cl /nologo /Zi /Fe:build\app.exe /Fo:build\ /Fd:build\ code/win32_handmade.cpp ^
+ /link /SUBSYSTEM:WINDOWS user32.lib gdi32.lib
+
+echo.
+echo Build completed at %TIME:~0,8%
+
 ```
