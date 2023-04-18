@@ -8,6 +8,7 @@ Current settings are:
 ```
 {
 	"theme": "Adaptive.sublime-theme",
+	// "font_face": "IBM Plex Mono",
 	"font_face": "Berkeley Mono",
 	"font_size": 14,
 	"ignored_packages":
@@ -21,7 +22,7 @@ Current settings are:
 		"no_bold"
 	],
 	"translate_tabs_to_spaces": true,
-	"color_scheme": "Packages/User/base16-ateliersavanna.dark.tmTheme",
+	"color_scheme": "Packages/User/atelier-themes/base16-atelierestuary.dark.tmTheme",
 	"dark_theme": "Default Dark.sublime-theme",
 	"light_theme": "Default.sublime-theme",
 	"hot_exit": "disabled",
@@ -50,7 +51,6 @@ Current settings are:
 	// of the current character
 	"block_caret": false,
 }
-
 
 ```
 
